@@ -1,0 +1,79 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+    margin-bottom: 60px;
+    background-image: url('../images/coffee.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    color: #2b1a12;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+h1, h2, h3 {
+    color: #5a2e16;
+}
+a {
+    color: #7a3e1d;
+}
+.navbar {
+    background-color: #f1dfc7;
+}
+.hero-box,
+.info-box {
+    background-color: rgba(255, 248, 235, 0.7);
+    padding: 30px;
+    border-radius: 12px;
+    margin-top: 30px;
+}
+.home-image {
+    max-width: 350px;
+    max-height: 400px;
+    width: 100%;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.btn-primary {
+    background-color: #7a3e1d;
+    border-color: #7a3e1d;
+}
+
+.btn-primary:hover {
+    background-color: #5a2e16;
+    border-color: #5a2e16;
+}
+.coffee-btn {
+    background-color: #7a3e1d;
+    color: white;
+    border: none;
+}
+
+.coffee-btn:hover {
+    background-color: #5a2e16;
+    color: white;
+}

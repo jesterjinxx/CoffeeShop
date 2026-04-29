@@ -1,0 +1,62 @@
+﻿@page
+@model CoffeeShop.Pages.Drinks.EditModel
+
+@{
+    ViewData["Title"] = "Edit";
+}
+<div class="info-box">
+<h1>Edit</h1>
+
+<h4>Drink</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="Drink.Id" />
+            <div class="form-group">
+<span class="text-danger">*</span>
+                <label asp-for="Drink.Name" class="control-label"></label>
+                <input asp-for="Drink.Name" class="form-control" aria-required="true"/>
+                <span asp-validation-for="Drink.Name" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+<span class="text-danger">*</span>
+                <label asp-for="Drink.Price" class="control-label"></label>
+                <input asp-for="Drink.Price" class="form-control" aria-required="true"/>
+                <span asp-validation-for="Drink.Price" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Drink.FlavorNotes" class="control-label"></label>
+                <input asp-for="Drink.FlavorNotes" class="form-control" />
+                <span asp-validation-for="Drink.FlavorNotes" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Drink.MilkType" class="control-label"></label>
+                <input asp-for="Drink.MilkType" class="form-control" />
+                <span asp-validation-for="Drink.MilkType" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Drink.CaffeineMg" class="control-label"></label>
+                <input asp-for="Drink.CaffeineMg" class="form-control" />
+                <span asp-validation-for="Drink.CaffeineMg" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Drink.CategoryId" class="control-label"></label>
+                <select asp-for="Drink.CategoryId" class="form-control" asp-items="ViewBag.CategoryId" ></select>
+                <span asp-validation-for="Drink.CategoryId" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn coffee-btn" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-page="./Index">Back to List</a>
+</div>
+</div>
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
